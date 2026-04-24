@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Timer</title>
+  <link rel="stylesheet" href="timer.css">
+</head>
+<body class="timer-page">
+
+<nav class="site-nav">
+    <h2>📘 Study Planner</h2>
+    <ul>
+
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timer.html">Timer</a></li>
+      <li><a href="tool.html">Tools</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li id="navSignIn"><a href="signin.html">Sign in</a></li>
+      <li id="navSignUp"><a href="signup.html">Sign up</a></li>
+    </ul>
+    <button id="logoutBtn" class="nav-logout" onclick="logout()" style="display:none;">Logout</button>
+  </nav>
+<div class="timer-container">
+
+  <h1>Pomodoro Timer</h1>
+  <div class="timer-settings">
+    <label for="timerMinutes">Minutes:</label>
+    <input id="timerMinutes" type="number" min="1" value="25">
+    <button onclick="setTimerDuration()">Set Time</button>
+  </div>
+
+  <div id="time">25:00</div>
+
+  <div class="buttons">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+</div>
+
+
+
+
+
+<!-- <svg width="200" height="200">
+  <circle cx="100" cy="100" r="90" stroke="#ddd" stroke-width="10" fill="none"/>
+  <circle id="progressCircle" cx="100" cy="100" r="90"
+    stroke="#8a5cff" stroke-width="10" fill="none"
+    stroke-dasharray="565"
+    stroke-dashoffset="0"/>
+</svg> -->
+
+<script src="script.js"></script>
+</body>
+</html>

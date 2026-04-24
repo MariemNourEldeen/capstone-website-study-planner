@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner - Profile</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <h2>📘 Study Planner</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timer.html">Timer</a></li>
+      <li><a href="tool.html">Tools</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li id="navSignIn"><a href="signin.html">Sign in</a></li>
+      <li id="navSignUp"><a href="signup.html">Sign up</a></li>
+    </ul>
+    <button id="logoutBtn" class="nav-logout" onclick="logout()" style="display:none;">Logout</button>
+  </nav>
+
+  <main class="profile-wrapper">
+    <section class="profile-card">
+      <h1>Your Profile</h1>
+      <p class="sub">Manage your account information</p>
+
+      <div class="profile-row">
+        <span class="label">Name</span>
+        <span id="profileName" class="value">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Email</span>
+        <span id="profileEmail" class="value">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Status</span>
+        <span id="profileJoined" class="value">-</span>
+      </div>
+
+      <button class="logout-main" onclick="logout()">Logout</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="site-nav">
+    <h2>📘 Study Planner</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="timer.html">Timer</a></li>
+      <li><a href="tool.html">Tools</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li id="navSignIn"><a href="signin.html">Sign in</a></li>
+      <li id="navSignUp"><a href="signup.html">Sign up</a></li>
+    </ul>
+    <button id="logoutBtn" class="nav-logout" onclick="logout()" style="display:none;">Logout</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <p class="small">✨ Your study companion</p>
+
+    <h1>
+      Organize Your Study,<br>
+      <span>Achieve Your Goals</span>
+    </h1>
+
+    <p class="desc">
+      Plan your tasks, stay focused with timers, and track your progress —
+      all in one beautiful app.
+    </p>
+
+    <button onclick="goToSignIn()">Get Started →</button>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="card">
+      <h3>📅 Planner</h3>
+      <p>Organize tasks, set priorities, and track your study progress daily.</p>
+    </div>
+
+    <div class="card">
+      <h3>⏱ Timer</h3>
+      <p>Stay focused with the Pomodoro technique and boost your productivity.</p>
+    </div>
+
+    <div class="card">
+      <h3>🛠 Tools</h3>
+      <p>Translation, motivational quotes, and study tips all in one place.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

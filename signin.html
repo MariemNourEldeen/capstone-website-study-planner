@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner - Sign In</title>
+    <link rel="stylesheet" href="signin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="site-nav">
+        <h2>📘 Study Planner</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="timer.html">Timer</a></li>
+            <li><a href="tool.html">Tools</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li id="navSignIn"><a href="signin.html">Sign in</a></li>
+            <li id="navSignUp"><a href="signup.html">Sign up</a></li>
+        </ul>
+        <button id="logoutBtn" class="nav-logout" onclick="logout()" style="display:none;">Logout</button>
+    </nav>
+
+    <main class="auth-container">
+        <div class="auth-header">
+            <h1>Welcome Back</h1>
+            <p>Log in to continue your study plan</p>
+        </div>
+
+        <div class="auth-card">
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">✉️</span>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <span>🔓</span> Sign in
+                </button>
+            </form>
+
+            <p class="footer-link">No account yet? <a href="signup.html">Create one</a></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
